@@ -23,17 +23,17 @@ const LINES = [
       { name: "富良野", km: 54.8 },
     ],
   },
+
   {
     name: "日高本線",
     nameEn: "HIDAKA LINE",
-    totalKm: 146.5, // 全通時の営業キロ。現存区間は苫小牧-鵡川30.5km
-    color: "#3d7ea6", // 太平洋沿いの海の青
+    totalKm: 146.5,
+    color: "#3d7ea6",
     stations: [
       { name: "苫小牧", km: 0.0 },
       { name: "勇払", km: 10.1 },
       { name: "浜厚真", km: 18.1 },
       { name: "鵡川", km: 30.5 },
-      // 以下、2021年4月1日廃止区間(鵡川-様似)
       { name: "汐見", km: 34.5, abandoned: true },
       { name: "富川", km: 38.5, abandoned: true },
       { name: "日高門別", km: 46.0, abandoned: true },
@@ -56,11 +56,12 @@ const LINES = [
       { name: "様似", km: 146.5, abandoned: true },
     ],
   },
+
   {
     name: "宗谷本線",
     nameEn: "SOYA LINE",
     totalKm: 259.4,
-    color: "#5cb3c9", // 日本最北・氷雪をイメージした水色
+    color: "#5cb3c9",
     stations: [
       { name: "旭川", km: 0.0 },
       { name: "旭川四条", km: null },
@@ -68,57 +69,58 @@ const LINES = [
       { name: "永山", km: null },
       { name: "北永山", km: null },
       { name: "比布", km: null },
-      { name: "南比布", km: null, abandoned: true }, // 2021年廃止
-      { name: "北比布", km: null, abandoned: true }, // 2021年廃止
+      { name: "南比布", km: null, abandoned: true },
+      { name: "北比布", km: null, abandoned: true },
       { name: "蘭留", km: null },
       { name: "塩狩", km: null },
       { name: "和寒", km: null },
-      { name: "東六線", km: null, abandoned: true }, // 2021年廃止
+      { name: "東六線", km: null, abandoned: true },
       { name: "剣淵", km: null },
-      { name: "北剣淵", km: null, abandoned: true }, // 2021年廃止
+      { name: "北剣淵", km: null, abandoned: true },
       { name: "士別", km: null },
-      { name: "下士別", km: null, abandoned: true }, // 2021年廃止
+      { name: "下士別", km: null, abandoned: true },
       { name: "多寄", km: null },
       { name: "瑞穂", km: null },
-      { name: "北星", km: null, abandoned: true }, // 2021年廃止
+      { name: "北星", km: null, abandoned: true },
       { name: "風連", km: null },
-      { name: "名寄高校", km: null }, // 旧・東風連。2022年移設改称
+      { name: "名寄高校", km: null },
       { name: "名寄", km: 76.2 },
       { name: "日進", km: null },
       { name: "智恵文", km: null },
       { name: "智北", km: null },
-      { name: "南美深", km: null, abandoned: true }, // 2021年廃止
+      { name: "南美深", km: null, abandoned: true },
       { name: "美深", km: null },
-      { name: "紋穂内", km: null, abandoned: true }, // 2021年廃止
+      { name: "紋穂内", km: null, abandoned: true },
       { name: "天塩川温泉", km: null },
       { name: "咲来", km: null },
       { name: "音威子府", km: 141.9 },
       { name: "筬島", km: null },
       { name: "佐久", km: null },
       { name: "天塩中川", km: null },
-      { name: "歌内", km: null, abandoned: true }, // 2022年廃止
+      { name: "歌内", km: null, abandoned: true },
       { name: "問寒別", km: null },
       { name: "糠南", km: null },
-      { name: "雄信内", km: null, abandoned: true }, // 2025年廃止
-      { name: "安牛", km: null, abandoned: true }, // 2021年廃止
-      { name: "上幌延", km: null, abandoned: true }, // 2021年廃止
+      { name: "雄信内", km: null, abandoned: true },
+      { name: "安牛", km: null, abandoned: true },
+      { name: "上幌延", km: null, abandoned: true },
       { name: "幌延", km: null },
-      { name: "南幌延", km: null, abandoned: true }, // 2025年廃止
-      { name: "徳満", km: null, abandoned: true }, // 2021年廃止
+      { name: "南幌延", km: null, abandoned: true },
+      { name: "徳満", km: null, abandoned: true },
       { name: "下沼", km: null },
       { name: "豊富", km: null },
       { name: "兜沼", km: null },
       { name: "勇知", km: null },
-      { name: "抜海", km: null, abandoned: true }, // 2025年廃止
+      { name: "抜海", km: null, abandoned: true },
       { name: "南稚内", km: null },
       { name: "稚内", km: 259.4 },
     ],
   },
+
   {
     name: "函館本線(海線)",
     nameEn: "HAKODATE LINE (SEA ROUTE)",
     totalKm: 112.3,
-    color: "#d68a3c", // 函館山の夜景をイメージした琥珀色
+    color: "#d68a3c",
     note:
       "函館〜長万部間(通称「海線」)。廃止駅(仁山・東山・姫川・鷲ノ巣・桂川・本石倉・北豊津・二股・蕨岱)は駅名の存在は確実ですが、並び順は要確認です。赤井川駅は2027年3月ダイヤ改正での廃止をJR北海道が検討中(未確定)です。",
     stations: [
@@ -128,17 +130,17 @@ const LINES = [
       { name: "大中山", km: null },
       { name: "七飯", km: null },
       { name: "新函館北斗", km: 17.9 },
-      { name: "仁山", km: null, abandoned: true }, // 2026年3月廃止
+      { name: "仁山", km: null, abandoned: true },
       { name: "大沼", km: null },
       { name: "大沼公園", km: null },
-      { name: "赤井川", km: null, planned: true }, // 2027年3月廃止検討中(未確定)
+      { name: "赤井川", km: null, planned: true },
       { name: "駒ヶ岳", km: null },
-      { name: "東山", km: null, abandoned: true }, // 2017年廃止
-      { name: "姫川", km: null, abandoned: true }, // 2016年に信号場化
+      { name: "東山", km: null, abandoned: true },
+      { name: "姫川", km: null, abandoned: true },
       { name: "森", km: null },
-      { name: "鷲ノ巣", km: null, abandoned: true }, // 2016年に信号場化
-      { name: "桂川", km: null, abandoned: true }, // 2017年廃止
-      { name: "本石倉", km: null, abandoned: true }, // 2017年廃止
+      { name: "鷲ノ巣", km: null, abandoned: true },
+      { name: "桂川", km: null, abandoned: true },
+      { name: "本石倉", km: null, abandoned: true },
       { name: "石倉", km: null },
       { name: "落部", km: null },
       { name: "野田生", km: null },
@@ -146,18 +148,19 @@ const LINES = [
       { name: "八雲", km: null },
       { name: "山崎", km: null },
       { name: "黒岩", km: null },
-      { name: "二股", km: null, abandoned: true }, // 2026年3月廃止
-      { name: "北豊津", km: null, abandoned: true }, // 2017年に信号場化
+      { name: "二股", km: null, abandoned: true },
+      { name: "北豊津", km: null, abandoned: true },
       { name: "国縫", km: null },
-      { name: "蕨岱", km: null, abandoned: true }, // 2017年廃止
+      { name: "蕨岱", km: null, abandoned: true },
       { name: "長万部", km: 112.3 },
     ],
   },
+
   {
     name: "函館本線(山線)",
     nameEn: "HAKODATE LINE (MOUNTAIN ROUTE)",
     totalKm: 140.2,
-    color: "#7a8c5c", // ニセコ・羊蹄山麓の山あいをイメージした緑
+    color: "#7a8c5c",
     note:
       "長万部〜小樽間。2030年度の北海道新幹線札幌延伸に伴い、並行在来線としてバス転換・廃止することが2026年3月に沿線自治体間で確定しています。",
     stations: [
@@ -180,11 +183,12 @@ const LINES = [
       { name: "小樽", km: 140.2 },
     ],
   },
+
   {
     name: "函館本線(小樽~旭川)",
     nameEn: "HAKODATE LINE (OTARU-ASAHIKAWA)",
     totalKm: 170.6,
-    color: "#b8433f", // 札幌の街並み・煉瓦色をイメージした赤
+    color: "#b8433f",
     stations: [
       { name: "小樽", km: 0.0 },
       { name: "南小樽", km: null },
@@ -229,11 +233,12 @@ const LINES = [
       { name: "旭川", km: 170.6 },
     ],
   },
+
   {
     name: "道南いさりび鉄道",
     nameEn: "SOUTH HOKKAIDO RAILWAY",
     totalKm: 37.8,
-    color: "#4a6b8a", // 「いさりび(漁火)」の夜の海をイメージした藍色
+    color: "#4a6b8a",
     note:
       "2016年、北海道新幹線開業に伴いJR江差線から経営分離された第三セクター路線です。列車は五稜郭〜函館間でJR函館本線に乗り入れます。",
     stations: [
@@ -251,11 +256,12 @@ const LINES = [
       { name: "木古内", km: 37.8 },
     ],
   },
+
   {
     name: "北海道新幹線",
     nameEn: "HOKKAIDO SHINKANSEN",
     totalKm: 148.8,
-    color: "#8a2be8", // H5系新幹線の帯色(紫)
+    color: "#8a2be8",
     note:
       "新青森〜新函館北斗間。新青森駅・奥津軽いまべつ駅は青森県内ですが、JR北海道が運営しています。",
     stations: [
@@ -265,11 +271,12 @@ const LINES = [
       { name: "新函館北斗", km: 148.8 },
     ],
   },
+
   {
     name: "函館本線(砂原支線)",
     nameEn: "HAKODATE LINE (SAWARA BRANCH)",
     totalKm: 35.3,
-    color: "#2f9e7a", // 内浦湾沿いのバイパスをイメージした青緑
+    color: "#2f9e7a",
     note:
       "大沼〜森間を内浦湾沿いに迂回する通称「砂原支線」。駒ヶ岳経由の本線バイパスとして戦時中に建設されました。普通列車のみ運行、1日5本程度と本数が少ないので計画的に。",
     stations: [
@@ -283,39 +290,41 @@ const LINES = [
       { name: "森", km: 35.3 },
     ],
   },
+
   {
     name: "留萌本線",
     nameEn: "RUMOI LINE",
     totalKm: 66.8,
-    color: "#5a6b7a", // 廃線を示す、灰みがかった青
+    color: "#5a6b7a",
     note:
-      "2026年3月31日をもって全線廃止(深川〜増毛)。段階的に廃止されたため駅ごとに廃止年が異なります: 2016年(留萌〜増毛間)、2023年(石狩沼田〜留萌間)、2026年(深川〜石狩沼田間)。区間ごとの営業キロは概算で、要確認です。",
+      "2026年3月31日をもって全線廃止(深川〜増毛)。段階的に廃止されたため駅ごとに廃止年が異なります。",
     stations: [
-      { name: "深川", km: 0.0, abandoned: true }, // 2026年3月廃止
-      { name: "北一已", km: 3.9, abandoned: true }, // 2026年3月廃止
-      { name: "秩父別", km: 8.5, abandoned: true }, // 2026年3月廃止
-      { name: "北秩父別", km: 11.9, abandoned: true }, // 2026年3月廃止
-      { name: "石狩沼田", km: 14.4, abandoned: true }, // 2026年3月廃止
-      { name: "恵比島", km: 23.3, abandoned: true }, // 2023年4月廃止
-      { name: "峠下", km: 29.5, abandoned: true }, // 2023年4月廃止
-      { name: "幌糠", km: 34.3, abandoned: true }, // 2023年4月廃止
-      { name: "藤山", km: 40.6, abandoned: true }, // 2023年4月廃止
-      { name: "大和田", km: 45.3, abandoned: true }, // 2023年4月廃止
-      { name: "留萌", km: 50.1, abandoned: true }, // 2023年4月廃止
-      { name: "瀬越", km: 53.5, abandoned: true }, // 2016年12月廃止
-      { name: "礼受", km: 56.5, abandoned: true }, // 2016年12月廃止
-      { name: "阿分", km: 59.5, abandoned: true }, // 2016年12月廃止
-      { name: "信砂", km: 61.8, abandoned: true }, // 2016年12月廃止
-      { name: "舎熊", km: 63.3, abandoned: true }, // 2016年12月廃止
-      { name: "朱文別", km: 65.0, abandoned: true }, // 2016年12月廃止
-      { name: "増毛", km: 66.8, abandoned: true }, // 2016年12月廃止
+      { name: "深川", km: 0.0, abandoned: true },
+      { name: "北一已", km: 3.9, abandoned: true },
+      { name: "秩父別", km: 8.5, abandoned: true },
+      { name: "北秩父別", km: 11.9, abandoned: true },
+      { name: "石狩沼田", km: 14.4, abandoned: true },
+      { name: "恵比島", km: 23.3, abandoned: true },
+      { name: "峠下", km: 29.5, abandoned: true },
+      { name: "幌糠", km: 34.3, abandoned: true },
+      { name: "藤山", km: 40.6, abandoned: true },
+      { name: "大和田", km: 45.3, abandoned: true },
+      { name: "留萌", km: 50.1, abandoned: true },
+      { name: "瀬越", km: 53.5, abandoned: true },
+      { name: "礼受", km: 56.5, abandoned: true },
+      { name: "阿分", km: 59.5, abandoned: true },
+      { name: "信砂", km: 61.8, abandoned: true },
+      { name: "舎熊", km: 63.3, abandoned: true },
+      { name: "朱文別", km: 65.0, abandoned: true },
+      { name: "増毛", km: 66.8, abandoned: true },
     ],
   },
+
   {
     name: "根室本線(滝川~富良野)",
     nameEn: "NEMURO LINE (TAKIKAWA-FURANO)",
     totalKm: 54.6,
-    color: "#c2703d", // 芦別・富良野の炭鉱と大地をイメージした赤茶
+    color: "#c2703d",
     stations: [
       { name: "滝川", km: 0.0 },
       { name: "赤平", km: null },
@@ -327,13 +336,14 @@ const LINES = [
       { name: "富良野", km: 54.6 },
     ],
   },
+
   {
     name: "根室本線(富良野~新得)",
     nameEn: "NEMURO LINE (FURANO-SHINTOKU)",
     totalKm: 81.7,
-    color: "#7a6a5a", // 映画「鉄道員」のセピア色の記憶をイメージした褐色
+    color: "#7a6a5a",
     note:
-      "2024年4月1日に全線廃止。東鹿越〜新得間は2016年の台風被害で運休したまま復旧されず廃止となりました。映画『鉄道員(ぽっぽや)』のロケ地として知られる幾寅駅もこの区間にあります。駅ごとの営業キロは要確認です。",
+      "2024年4月1日に全線廃止。東鹿越〜新得間は2016年の台風被害で運休したまま復旧されず廃止となりました。映画『鉄道員(ぽっぽや)』のロケ地として知られる幾寅駅もこの区間にあります。",
     stations: [
       { name: "富良野", km: 0.0, abandoned: true },
       { name: "布部", km: null, abandoned: true },
@@ -346,11 +356,12 @@ const LINES = [
       { name: "新得", km: 81.7, abandoned: true },
     ],
   },
+
   {
     name: "根室本線(新得~釧路)",
     nameEn: "NEMURO LINE (SHINTOKU-KUSHIRO)",
     totalKm: 172.1,
-    color: "#1f6f78", // 十勝平野から釧路湿原へ抜ける深い青緑
+    color: "#1f6f78",
     note:
       "特急「おおぞら」「とかち」も走る幹線区間(石勝線経由で札幌と直結)。",
     stations: [
@@ -381,12 +392,14 @@ const LINES = [
       { name: "釧路", km: 172.1 },
     ],
   },
+
   {
     name: "根室本線(釧路~根室・花咲線)",
     nameEn: "NEMURO LINE (KUSHIRO-NEMURO / HANASAKI LINE)",
     totalKm: 135.4,
-    color: "#d9636f", // 「花咲線」の愛称にちなんだ花のような桃色
-    note: "日本最東端の路線。愛称「花咲線」は根室名産の花咲ガニに由来します。",
+    color: "#d9636f",
+    note:
+      "日本最東端の路線。愛称「花咲線」は根室名産の花咲ガニに由来します。",
     stations: [
       { name: "釧路", km: 0.0 },
       { name: "東釧路", km: null },
@@ -407,12 +420,13 @@ const LINES = [
       { name: "根室", km: 135.4 },
     ],
   },
+
   {
     name: "室蘭本線(長万部~苫小牧)",
     nameEn: "MURORAN LINE (OSHAMAMBE-TOMAKOMAI)",
     totalKm: 135.2,
-    color: "#4a7a96", // 噴火湾・室蘭港の鉄鋼の街をイメージした鋼青
-    note: "特急「北斗」が走る幹線区間。小幌駅は秘境駅として有名です。区間途中の営業キロは一部要確認です。",
+    color: "#4a7a96",
+    note: "特急「北斗」が走る幹線区間。小幌駅は秘境駅として有名です。",
     stations: [
       { name: "長万部", km: 0.0 },
       { name: "静狩", km: null },
@@ -446,11 +460,12 @@ const LINES = [
       { name: "苫小牧", km: 135.2 },
     ],
   },
+
   {
     name: "室蘭本線(苫小牧~岩見沢)",
     nameEn: "MURORAN LINE (TOMAKOMAI-IWAMIZAWA)",
     totalKm: 75.8,
-    color: "#9aa83f", // 空知の田園地帯をイメージした黄緑
+    color: "#9aa83f",
     note: "特急の走る長万部〜苫小牧側とは対照的に、普通列車のみのローカル区間です。",
     stations: [
       { name: "苫小牧", km: 0.0 },
@@ -469,11 +484,12 @@ const LINES = [
       { name: "岩見沢", km: 75.8 },
     ],
   },
+
   {
     name: "室蘭本線(室蘭支線)",
     nameEn: "MURORAN LINE (MURORAN BRANCH)",
     totalKm: 7.0,
-    color: "#e0672e", // 製鉄の街・室蘭の溶鉱炉をイメージした橙
+    color: "#e0672e",
     note: "東室蘭〜室蘭間の支線。かつての室蘭本線本来の起点側にあたります。",
     stations: [
       { name: "東室蘭", km: 0.0 },
@@ -481,6 +497,185 @@ const LINES = [
       { name: "御崎", km: null },
       { name: "母恋", km: null },
       { name: "室蘭", km: 7.0 },
+    ],
+  },
+
+  // =========================================================
+  // ここから追加5路線
+  // =========================================================
+
+  {
+    name: "千歳線",
+    nameEn: "CHITOSE LINE",
+    totalKm: 59.2,
+    color: "#2e6f95",
+    note:
+      "白石〜沼ノ端間。南千歳〜新千歳空港間の空港支線も含む、札幌と新千歳空港・苫小牧方面を結ぶ主要路線。",
+    stations: [
+      { name: "白石", km: 0.0 },
+      { name: "平和", km: null },
+      { name: "新札幌", km: null },
+      { name: "上野幌", km: null },
+      { name: "北広島", km: null },
+      { name: "島松", km: null },
+      { name: "恵み野", km: null },
+      { name: "恵庭", km: null },
+      { name: "サッポロビール庭園", km: null },
+      { name: "長都", km: null },
+      { name: "千歳", km: null },
+      { name: "南千歳", km: null },
+      { name: "植苗", km: null },
+      { name: "沼ノ端", km: 59.2 },
+
+      // 南千歳から分岐する空港支線
+      { name: "新千歳空港", km: null },
+    ],
+  },
+
+  {
+    name: "石勝線",
+    nameEn: "SEKISHO LINE",
+    totalKm: 132.4,
+    color: "#8a6a3b",
+    note:
+      "南千歳〜新得間。2024年3月に滝ノ上駅が廃止されたため、廃止駅も記録対象として残しています。",
+    stations: [
+      { name: "南千歳", km: 0.0 },
+      { name: "追分", km: null },
+      { name: "川端", km: null },
+      { name: "滝ノ上", km: null, abandoned: true }, // 2024年3月廃止
+      { name: "新夕張", km: null },
+      { name: "占冠", km: null },
+      { name: "トマム", km: null },
+      { name: "新得", km: 132.4 },
+    ],
+  },
+
+  {
+    name: "石北本線",
+    nameEn: "SEKIHOKU MAIN LINE",
+    totalKm: 234.0,
+    color: "#7a5e3c",
+    note:
+      "新旭川〜網走間。近年廃止された駅も記録対象として残しています。",
+    stations: [
+      { name: "新旭川", km: 0.0 },
+      { name: "南永山", km: null },
+      { name: "東旭川", km: null },
+
+      // 2021年3月廃止
+      { name: "北日ノ出", km: null, abandoned: true },
+
+      { name: "桜岡", km: null },
+      { name: "当麻", km: null },
+      { name: "将軍山", km: null, abandoned: true }, // 2021年3月廃止
+      { name: "伊香牛", km: null },
+      { name: "愛別", km: null },
+      { name: "中愛別", km: null },
+      { name: "愛山", km: null, abandoned: true }, // 2024年3月廃止
+      { name: "安足間", km: null },
+      { name: "東雲", km: null, abandoned: true }, // 2021年3月廃止
+      { name: "上川", km: null },
+      { name: "白滝", km: null },
+      { name: "丸瀬布", km: null },
+      { name: "瀬戸瀬", km: null },
+      { name: "遠軽", km: null },
+      { name: "安国", km: null },
+      { name: "生野", km: null, abandoned: true }, // 2021年3月廃止
+      { name: "生田原", km: null },
+      { name: "西留辺蘂", km: null },
+      { name: "留辺蘂", km: null },
+      { name: "相内", km: null },
+      { name: "東相内", km: null },
+      { name: "西北見", km: null },
+      { name: "北見", km: null },
+      { name: "柏陽", km: null },
+      { name: "愛し野", km: null },
+      { name: "端野", km: null },
+      { name: "緋牛内", km: null },
+      { name: "美幌", km: null },
+      { name: "西女満別", km: null },
+      { name: "女満別", km: null },
+      { name: "網走", km: 234.0 },
+    ],
+  },
+
+  {
+    name: "釧網本線",
+    nameEn: "SENMO MAIN LINE",
+    totalKm: 166.2,
+    color: "#47603d",
+    note:
+      "東釧路〜網走間。釧路湿原・摩周・知床方面を結ぶ路線。近年廃止された駅も記録対象として残しています。",
+    stations: [
+      { name: "東釧路", km: 0.0 },
+      { name: "遠矢", km: null },
+      { name: "釧路湿原", km: null },
+      { name: "細岡", km: null },
+      { name: "塘路", km: null },
+      { name: "茅沼", km: null },
+      { name: "標茶", km: null },
+      { name: "磯分内", km: null },
+      { name: "南弟子屈", km: null, abandoned: true }, // 2020年3月廃止
+      { name: "摩周", km: null },
+      { name: "美留和", km: null },
+      { name: "緑", km: null },
+      { name: "川湯温泉", km: null },
+      { name: "札弦", km: null },
+      { name: "清里町", km: null },
+      { name: "南斜里", km: null, abandoned: true }, // 2021年3月廃止
+      { name: "中斜里", km: null },
+      { name: "知床斜里", km: null },
+      { name: "止別", km: null },
+      { name: "浜小清水", km: null },
+      { name: "原生花園", km: null },
+      { name: "北浜", km: null },
+      { name: "桂台", km: null },
+      { name: "網走", km: 166.2 },
+    ],
+  },
+
+  {
+    name: "学園都市線（札沼線）",
+    nameEn: "GAKUENTOSHI LINE (SASSHO LINE)",
+    totalKm: 28.9,
+    color: "#6b7396",
+    note:
+      "現在は桑園〜北海道医療大学間。2020年5月に北海道医療大学〜新十津川間が廃止されたため、廃止区間の駅も記録対象として残しています。",
+    stations: [
+      // 現在の営業区間
+      { name: "桑園", km: 0.0 },
+      { name: "八軒", km: null },
+      { name: "新川", km: null },
+      { name: "新琴似", km: null },
+      { name: "太平", km: null },
+      { name: "百合が原", km: null },
+      { name: "篠路", km: null },
+      { name: "拓北", km: null },
+      { name: "あいの里教育大", km: null },
+      { name: "あいの里公園", km: null },
+      { name: "ロイズタウン", km: null },
+      { name: "太美", km: null },
+      { name: "当別", km: null },
+      { name: "北海道医療大学", km: 28.9 },
+
+      // 2020年5月7日廃止
+      { name: "石狩金沢", km: null, abandoned: true },
+      { name: "本中小屋", km: null, abandoned: true },
+      { name: "中小屋", km: null, abandoned: true },
+      { name: "月ヶ岡", km: null, abandoned: true },
+      { name: "知来乙", km: null, abandoned: true },
+      { name: "石狩月形", km: null, abandoned: true },
+      { name: "豊ヶ岡", km: null, abandoned: true },
+      { name: "札比内", km: null, abandoned: true },
+      { name: "晩生内", km: null, abandoned: true },
+      { name: "札的", km: null, abandoned: true },
+      { name: "浦臼", km: null, abandoned: true },
+      { name: "鶴沼", km: null, abandoned: true },
+      { name: "於札内", km: null, abandoned: true },
+      { name: "南下徳富", km: null, abandoned: true },
+      { name: "下徳富", km: null, abandoned: true },
+      { name: "新十津川", km: null, abandoned: true },
     ],
   },
 ];
