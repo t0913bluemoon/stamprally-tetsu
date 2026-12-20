@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect x="8" y="8" width="496" height="496" rx="96" fill="#241d33"/>
+<rect x="116" y="76" width="280" height="360" rx="22" fill="#f5f0e3"/>
+<rect x="116" y="76" width="280" height="70" rx="22" fill="#4a3a6b"/>
+<text x="256" y="124" text-anchor="middle" font-family="'Noto Sans CJK JP',sans-serif" font-size="40" font-weight="700" fill="#ffffff" letter-spacing="4">記録簿</text>
+<g stroke="#9c9581" stroke-width="7" stroke-linecap="round">
+<line x1="156" y1="196" x2="356" y2="196"/><line x1="156" y1="258" x2="356" y2="258"/><line x1="156" y1="320" x2="286" y2="320"/></g>
+<g transform="translate(322,348) rotate(-8)">
+<circle cx="0" cy="0" r="66" fill="none" stroke="#c0392b" stroke-width="11"/>
+<circle cx="0" cy="0" r="50" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="0" y="18" text-anchor="middle" font-family="'Noto Sans CJK JP',sans-serif" font-size="46" font-weight="700" fill="#c0392b">乗務</text>
+</g>
+</svg>
